@@ -1,0 +1,24 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.header {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+li {
+    display: inline;
+    color: gray;
+    cursor: pointer;
+}
+
+ul {
+    margin: 5px;
+}
+
+li:hover {
+    color: white;
+}
